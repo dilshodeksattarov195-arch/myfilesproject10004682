@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerspdate",
+        "uuid": 20460340,
+        "checksum": "7k0gwg"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
